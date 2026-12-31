@@ -154,3 +154,4 @@
 {"name":"offline batch 153 with 0 collisions","input":"record,field,base,office,onsite\nsite153,property0,open,review,review","expect":{"resolved":["review"]}}
 {"name":"offline batch 154 with 1 collisions","input":"record,field,base,office,onsite\nsite154,property0,pending,active,open\nsite154,property1,\"Mon, Thu\",\"Mon, Thu\",\"Mon, Thu\"","expect":{"resolved":[null,"Mon, Thu"]}}
 {"name":"offline batch 155 with 0 collisions","input":"record,field,base,office,onsite\nsite155,property0,review,review,review\nsite155,property1,,,active\nsite155,property2,active,\"Mon, Thu\",active","expect":{"resolved":["review","active","Mon, Thu"]}}
+{"name":"offline batch 156 with 1 collisions","input":"record,field,base,office,onsite\nsite156,property0,,,closed\nsite156,property1,sat,pending,sat\nsite156,property2,pending,open,open\nsite156,property3,sat,\"Mon, Thu\",active","expect":{"resolved":["closed","pending","open",null]}}
