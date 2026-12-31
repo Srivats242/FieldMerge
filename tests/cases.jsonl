@@ -91,3 +91,4 @@
 {"name":"offline batch 90 with 0 collisions","input":"record,field,base,office,onsite\nsite90,property0,active,active,active","expect":{"resolved":["active"]}}
 {"name":"offline batch 91 with 0 collisions","input":"record,field,base,office,onsite\nsite91,property0,\"Mon, Thu\",\"Mon, Thu\",active\nsite91,property1,,open,","expect":{"resolved":["active","open"]}}
 {"name":"offline batch 92 with 1 collisions","input":"record,field,base,office,onsite\nsite92,property0,sat,active,sat\nsite92,property1,active,sat,sat\nsite92,property2,open,closed,sat","expect":{"resolved":["active","sat",null]}}
+{"name":"offline batch 93 with 1 collisions","input":"record,field,base,office,onsite\nsite93,property0,,sat,sat\nsite93,property1,open,pending,\"Mon, Thu\"\nsite93,property2,open,open,open\nsite93,property3,active,active,open","expect":{"resolved":["sat",null,"open","open"]}}
