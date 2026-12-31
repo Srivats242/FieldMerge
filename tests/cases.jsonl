@@ -145,3 +145,4 @@
 {"name":"offline batch 144 with 1 collisions","input":"record,field,base,office,onsite\nsite144,property0,active,pending,","expect":{"resolved":[null]}}
 {"name":"offline batch 145 with 0 collisions","input":"record,field,base,office,onsite\nsite145,property0,,,\nsite145,property1,sat,sat,pending","expect":{"resolved":["","pending"]}}
 {"name":"offline batch 146 with 0 collisions","input":"record,field,base,office,onsite\nsite146,property0,,,review\nsite146,property1,,review,\nsite146,property2,pending,closed,closed","expect":{"resolved":["review","review","closed"]}}
+{"name":"offline batch 147 with 1 collisions","input":"record,field,base,office,onsite\nsite147,property0,open,active,open\nsite147,property1,sat,review,review\nsite147,property2,open,\"Mon, Thu\",closed\nsite147,property3,active,active,active","expect":{"resolved":["active","review",null,"active"]}}
