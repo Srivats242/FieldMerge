@@ -1,0 +1,1 @@
+{"name":"offline batch 0 with 0 collisions","input":"record,field,base,office,onsite\nsite0,property0,closed,closed,closed","expect":{"resolved":["closed"]}}
