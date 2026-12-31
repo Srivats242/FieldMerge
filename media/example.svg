@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 416" width="1000" height="416" role="img"><title>Two empty results require different actions</title>
+<rect x="0" y="0" width="1000" height="416" fill="#112138" rx="16"/>
+<text x="32" y="37" fill="#60e1c4" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">FIELDMERGE    /    SAMPLE MERGE</text>
+<text x="32" y="78" fill="#eff6ff" font-size="30" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">Two empty results require different actions</text>
+<text x="46" y="115" fill="#b3c6de" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">RECORD / FIELD</text>
+<text x="280" y="115" fill="#b3c6de" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">BASE</text>
+<text x="390" y="115" fill="#b3c6de" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">OFFICE</text>
+<text x="516" y="115" fill="#b3c6de" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">ONSITE</text>
+<text x="652" y="115" fill="#b3c6de" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">RESULT</text>
+<text x="808" y="115" fill="#b3c6de" font-size="16" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">DECISION</text>
+<rect x="30" y="134" width="940" height="39" fill="#1b314c" rx="6"/>
+<text x="46" y="160" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">Library / hours</text>
+<text x="280" y="160" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">9-5</text>
+<text x="390" y="160" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">9-6</text>
+<text x="516" y="160" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">9-5</text>
+<text x="652" y="160" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">9-6</text>
+<text x="808" y="160" fill="#60e1c4" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">Office</text>
+<rect x="30" y="179" width="940" height="39" fill="#172b44" rx="6"/>
+<text x="46" y="205" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">Library / entrance</text>
+<text x="280" y="205" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">North</text>
+<text x="390" y="205" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">East</text>
+<text x="516" y="205" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">East</text>
+<text x="652" y="205" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">East</text>
+<text x="808" y="205" fill="#60e1c4" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">Agreed</text>
+<rect x="30" y="224" width="940" height="39" fill="#1b314c" rx="6"/>
+<text x="46" y="250" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">Pool / hours</text>
+<text x="280" y="250" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">8-4</text>
+<text x="390" y="250" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">8-6</text>
+<text x="516" y="250" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">8-5</text>
+<text x="652" y="250" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">—</text>
+<text x="808" y="250" fill="#ffc176" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">Conflict</text>
+<rect x="30" y="269" width="940" height="39" fill="#172b44" rx="6"/>
+<text x="46" y="295" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">Pool / notes</text>
+<text x="280" y="295" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">Closed</text>
+<text x="390" y="295" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">Closed</text>
+<text x="516" y="295" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">—</text>
+<text x="652" y="295" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">—</text>
+<text x="808" y="295" fill="#90bdff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">Clear</text>
+<rect x="30" y="314" width="940" height="39" fill="#1b314c" rx="6"/>
+<text x="46" y="340" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">Hall / status</text>
+<text x="280" y="340" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">Open</text>
+<text x="390" y="340" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">Open</text>
+<text x="516" y="340" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">Open</text>
+<text x="652" y="340" fill="#eff6ff" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="500">Open</text>
+<text x="808" y="340" fill="#b3c6de" font-size="19" font-family="Arial, Helvetica, sans-serif" text-anchor="start" font-weight="700">Unchanged</text>
+</svg>
