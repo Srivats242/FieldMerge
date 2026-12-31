@@ -1,0 +1,6 @@
+record,field,base,office,onsite
+Library,hours,9-5,9-6,9-5
+Library,entrance,North,East,East
+Pool,hours,8-4,8-6,8-5
+Pool,notes,Closed,Closed,
+Hall,status,Open,Open,Open
