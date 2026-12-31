@@ -1,2 +1,3 @@
 {"name":"offline batch 0 with 0 collisions","input":"record,field,base,office,onsite\nsite0,property0,closed,closed,closed","expect":{"resolved":["closed"]}}
 {"name":"offline batch 1 with 0 collisions","input":"record,field,base,office,onsite\nsite1,property0,pending,pending,review\nsite1,property1,,review,","expect":{"resolved":["review","review"]}}
+{"name":"offline batch 2 with 1 collisions","input":"record,field,base,office,onsite\nsite2,property0,closed,review,closed\nsite2,property1,\"Mon, Thu\",active,active\nsite2,property2,sat,\"Mon, Thu\",review","expect":{"resolved":["review","active",null]}}
