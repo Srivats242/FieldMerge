@@ -4,13 +4,17 @@
 
 ## What changed while the field team was offline?
 
-FieldMerge compares office and onsite edits with their shared original. In the five-field sample, **three updates can be applied**, one field stays unchanged and one needs a person to decide.
+A field team returning from an offline visit can compare its edits with changes made at the office. Of five sample fields, **three have clear updates**, one stays unchanged and one needs a decision.
 
 [![A clear and a conflict both produce empty result cells, but only the clear represents a deletion.](media/example.svg)](https://srivats242.github.io/FieldMerge/)
 
-## Try a change
+## Try the sample
 
-The app opens with fictional data. In the Pool hours row, change the onsite value from `8-5` to `8-6` and select **Analyze**. The two edits now agree. Conflicts fall to zero and changes rise to four. The cleared Pool notes stay empty.
+1. Open [FieldMerge](https://srivats242.github.io/FieldMerge/). The sample runs immediately without sign-in or installation.
+2. In **Input**, find the Pool hours row and change the onsite value from `8-5` to `8-6`.
+3. Select **Analyze**. Both teams now agree. Conflicts fall to **zero** and changes rise to **four**. Pool notes still show a deliberate deletion.
+
+Read **Status** before **Result**. A blank cell marked **Clear** means someone deliberately removed the old value. A blank marked **Conflict** means the two edits disagree. Keep the original until someone resolves it.
 
 <details>
 <summary>Sample results and original input</summary>
@@ -34,11 +38,19 @@ Hall,status,Open,Open,Open
 
 </details>
 
+## Use your own data
+
+Use one row per record and field. The `base` column holds the value before either team edited it. Copy that value into any side that left it unchanged. Leave a side blank only if its value should be empty. Keep the header and column order in the sample CSV (a spreadsheet saved as comma-separated values).
+
+- **Open file** reads a UTF-8 file up to 512 KiB and 2,000 data rows. You can also paste text into **Input** and choose **Analyze**.
+- **Export CSV** saves the table after you search or sort it. Filtering changes the exported rows. The chart and totals still describe the full input.
+- **Reset sample** replaces your edits with the fictional example. Files stay in this tab. Export the results before refreshing.
+
 ## Two blank results with opposite meanings
 
 Pool hours started at `8-4`. Both teams changed the value differently, so the report keeps both proposals and marks **Conflict**. Pool notes started at `Closed`. The office left that text unchanged and the onsite team removed it, so **Clear** is intentional.
 
-The engine represents an unresolved value as `null` and a deletion as an empty string. The CSV shows both as blank. Any importer must check **Status** before writing **Result**.
+Internally, the app represents an unresolved value as `null` and a deletion as an empty string. The CSV shows both as blank. Any importer must check **Status** before writing **Result**.
 
 ```mermaid
 flowchart LR
@@ -55,26 +67,20 @@ Three-way merge preserves identical edits, accepts one-sided updates and withhol
 
 Values are trimmed and compared as exact strings. A blank result with Conflict means unresolved. A blank result with Clear means a deletion. Review these before importing. No remote changes are made.
 
-## Use your own data
-
-Use one row per record and field. Include the original value in base. Empty cells represent deletion. To resolve a conflict, make both edits agree and analyze again. Keep the sample header and column order.
-
-Open a UTF-8 CSV file up to 512 KiB and 2,000 data rows, or paste the contents into **Input**. Search and sort the table, then select **Export CSV** to save the visible rows. The chart continues to show the full analysis.
-
-Files stay in this tab. Refreshing discards edits. No account or installation is required.
-
-## Reproduce the results
+## Tests and local setup
 
 **247 tests passed** with **82.76% line coverage** in [engine.mjs](engine.mjs) on Node.js 22. The [suite](test.mjs) checks three-way resolution, deliberate clears and duplicate field keys. The measurement covers the calculation module only.
 
 [app.mjs](app.mjs) handles the form, chart and export. It calls the same `analyze(text)` function as the tests. [config.mjs](config.mjs) holds the sample and field definitions. GitHub Pages serves these files directly.
+
+To run locally, install Node.js 22 and Python 3, then open a terminal in the project folder. These tools are only needed for local development.
 
 ```sh
 node --test --experimental-test-coverage test.mjs
 python -m http.server 8080 --bind 127.0.0.1
 ```
 
-Run these commands from the repository root, then open [localhost:8080](http://127.0.0.1:8080/). No build step is required.
+The first command runs the tests. The second starts the app at [localhost:8080](http://127.0.0.1:8080/). Stop the server with Ctrl+C.
 
 <details>
 <summary>Test data and contributions</summary>
